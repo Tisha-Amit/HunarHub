@@ -11,18 +11,20 @@ const app = express();
 connectDB();
 
 // Middleware
-// CORS — allow local dev and Vercel production
+// CORS — allow local dev + Vercel production (hardcoded as guaranteed fallback)
 const allowedOrigins = [
   'http://localhost:5173',
   'http://localhost:3000',
-  process.env.CLIENT_URL,
+  'https://hunar-hub-blond.vercel.app', // production frontend — always allowed
+  process.env.CLIENT_URL,               // optional extra origin from env
 ].filter(Boolean);
 
 app.use(cors({
   origin: (origin, callback) => {
-    // Allow requests with no origin (mobile apps, curl, etc.)
+    // Allow requests with no origin (Postman, mobile apps, curl, health checks)
     if (!origin) return callback(null, true);
     if (allowedOrigins.includes(origin)) return callback(null, true);
+    console.warn(`CORS blocked origin: ${origin}`);
     callback(new Error('Not allowed by CORS'));
   },
   credentials: true,
