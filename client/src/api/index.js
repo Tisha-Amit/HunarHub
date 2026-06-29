@@ -1,7 +1,13 @@
 import axios from 'axios';
 
+// In dev, Vite proxy handles /api → localhost:5000
+// In production (Vercel), use the Render backend URL directly
+const PROD_API = 'https://hunarhub-0buw.onrender.com/api';
+const isLocalhost = typeof window !== 'undefined' &&
+  (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
+
 const API = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api',
+  baseURL: import.meta.env.VITE_API_URL || (isLocalhost ? '/api' : PROD_API),
   headers: { 'Content-Type': 'application/json' },
 });
 
