@@ -26,7 +26,7 @@ function EntDashHome({ profile }) {
       <h2 style={{ marginBottom: '0.5rem' }}>Dashboard</h2>
       <p style={{ color: 'var(--gray-500)', marginBottom: '2rem' }}>Manage your business and track performance</p>
       <div className="stats-grid">
-        <div className="stat-card purple"><div className="stat-icon purple"><DollarSign size={22} /></div><div className="stat-value">Rs. {(profile?.totalEarnings || 0).toLocaleString()}</div><div className="stat-label">Total Earnings</div></div>
+        <div className="stat-card purple"><div className="stat-icon purple"><DollarSign size={22} /></div><div className="stat-value">?{(profile?.totalEarnings || 0).toLocaleString()}</div><div className="stat-label">Total Earnings</div></div>
         <div className="stat-card amber"><div className="stat-icon amber"><Wrench size={22} /></div><div className="stat-value">{pending}</div><div className="stat-label">Pending Requests</div></div>
         <div className="stat-card green"><div className="stat-icon green"><CheckCircle size={22} /></div><div className="stat-value">{requests.filter(r => r.status === 'completed').length}</div><div className="stat-label">Completed Services</div></div>
         <div className="stat-card blue"><div className="stat-icon blue"><Package size={22} /></div><div className="stat-value">{orders.length}</div><div className="stat-label">Total Orders</div></div>
@@ -139,11 +139,11 @@ function EntProfile() {
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
               <div className="form-group">
-                <label className="form-label">Min Price (Rs.)</label>
+                <label className="form-label">Min Price (?)</label>
                 <input className="form-control" type="number" value={form.priceMin} onChange={e => setForm({ ...form, priceMin: e.target.value })} placeholder="500" />
               </div>
               <div className="form-group">
-                <label className="form-label">Max Price (Rs.)</label>
+                <label className="form-label">Max Price (?)</label>
                 <input className="form-control" type="number" value={form.priceMax} onChange={e => setForm({ ...form, priceMax: e.target.value })} placeholder="15000" />
               </div>
             </div>
@@ -235,7 +235,7 @@ function EntProducts() {
                       <span style={{ fontWeight: 600 }}>{p.title}</span>
                     </div>
                   </td>
-                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>Rs. {p.price?.toLocaleString()}</td>
+                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>?{p.price?.toLocaleString()}</td>
                   <td>{p.stock}</td>
                   <td>{p.category?.name || '—'}</td>
                   <td>
@@ -262,7 +262,7 @@ function EntProducts() {
               <div className="form-group"><label className="form-label">Title *</label><input className="form-control" required value={form.title} onChange={e => setForm({ ...form, title: e.target.value })} placeholder="e.g. Handmade Clay Pot" /></div>
               <div className="form-group"><label className="form-label">Description</label><textarea className="form-control" value={form.description} onChange={e => setForm({ ...form, description: e.target.value })} placeholder="Describe your product..." /></div>
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '0.75rem' }}>
-                <div className="form-group"><label className="form-label">Price (Rs.) *</label><input className="form-control" type="number" required value={form.price} onChange={e => setForm({ ...form, price: e.target.value })} /></div>
+                <div className="form-group"><label className="form-label">Price (?) *</label><input className="form-control" type="number" required value={form.price} onChange={e => setForm({ ...form, price: e.target.value })} /></div>
                 <div className="form-group"><label className="form-label">Stock</label><input className="form-control" type="number" value={form.stock} onChange={e => setForm({ ...form, stock: e.target.value })} /></div>
                 <div className="form-group"><label className="form-label">Category</label><select className="form-control" value={form.category} onChange={e => setForm({ ...form, category: e.target.value })}><option value="">Select</option>{categories.map(c => <option key={c._id} value={c._id}>{c.name}</option>)}</select></div>
               </div>
@@ -313,7 +313,7 @@ function EntServiceRequests() {
                 </div>
                 <p style={{ color: 'var(--gray-700)', marginBottom: '0.75rem' }}>{r.description}</p>
                 <div style={{ display: 'flex', gap: '1.5rem', fontSize: '0.85rem', color: 'var(--gray-500)', marginBottom: r.status === 'pending' ? '1rem' : 0 }}>
-                  {r.budget > 0 && <span>💰 Rs. {r.budget.toLocaleString()}</span>}
+                  {r.budget > 0 && <span>💰 ?{r.budget.toLocaleString()}</span>}
                   {r.scheduledDate && <span>📅 {new Date(r.scheduledDate).toLocaleDateString()}</span>}
                   {r.address && <span>📍 {r.address}</span>}
                 </div>
@@ -363,7 +363,7 @@ function EntOrders() {
                 <tr key={o._id}>
                   <td style={{ fontWeight: 600 }}>{o.customerId?.name}</td>
                   <td>{o.items?.length} item(s)</td>
-                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>Rs. {o.totalAmount?.toLocaleString()}</td>
+                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</td>
                   <td><span className={`badge badge-${sc[o.status] || 'gray'}`}>{o.status}</span></td>
                   <td style={{ color: 'var(--gray-500)' }}>{new Date(o.createdAt).toLocaleDateString()}</td>
                   <td>

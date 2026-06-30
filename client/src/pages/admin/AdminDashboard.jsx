@@ -33,7 +33,7 @@ function Analytics() {
         <div className="stat-card purple"><div className="stat-icon purple"><Users size={22} /></div><div className="stat-value">{data.totalUsers}</div><div className="stat-label">Total Customers</div></div>
         <div className="stat-card amber"><div className="stat-icon amber"><CheckCircle size={22} /></div><div className="stat-value">{data.approvedEntrepreneurs}</div><div className="stat-label">Active Artisans</div></div>
         <div className="stat-card green"><div className="stat-icon green"><ShoppingBag size={22} /></div><div className="stat-value">{data.totalOrders}</div><div className="stat-label">Total Orders</div></div>
-        <div className="stat-card blue"><div className="stat-icon blue"><BarChart2 size={22} /></div><div className="stat-value">Rs. {(data.totalRevenue || 0).toLocaleString()}</div><div className="stat-label">Total Revenue</div></div>
+        <div className="stat-card blue"><div className="stat-icon blue"><BarChart2 size={22} /></div><div className="stat-value">?{(data.totalRevenue || 0).toLocaleString()}</div><div className="stat-label">Total Revenue</div></div>
       </div>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1.5rem', marginTop: '2rem' }}>
@@ -183,7 +183,7 @@ function AdminOrders() {
                 <td style={{ fontWeight: 600, color: 'var(--gray-500)', fontSize: '0.8rem' }}>#{o._id.slice(-6).toUpperCase()}</td>
                 <td>{o.customerId?.name || '—'}</td>
                 <td>{o.entrepreneurId?.businessName || '—'}</td>
-                <td style={{ fontWeight: 700, color: 'var(--primary)' }}>Rs. {o.totalAmount?.toLocaleString()}</td>
+                <td style={{ fontWeight: 700, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</td>
                 <td><span className={`badge ${o.paymentStatus === 'paid' ? 'badge-success' : 'badge-warning'}`}>{o.paymentStatus}</span></td>
                 <td><span className={`badge badge-${sc[o.status] || 'gray'}`}>{o.status}</span></td>
                 <td style={{ color: 'var(--gray-500)' }}>{new Date(o.createdAt).toLocaleDateString()}</td>

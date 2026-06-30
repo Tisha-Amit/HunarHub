@@ -82,7 +82,7 @@ export default function Cart() {
                     />
                     <div style={{ flex: 1 }}>
                       <h4 style={{ marginBottom: '0.25rem', fontSize: '1rem' }}>{item.title}</h4>
-                      <p style={{ fontSize: '0.875rem', color: 'var(--gray-500)', marginBottom: '0.75rem' }}>Rs. {item.price?.toLocaleString()} each</p>
+                      <p style={{ fontSize: '0.875rem', color: 'var(--gray-500)', marginBottom: '0.75rem' }}>?{item.price?.toLocaleString()} each</p>
                       <div className="cart-item-qty-ctrl">
                         <button className="qty-btn" onClick={() => updateQty(item._id, item.qty - 1)}><Minus size={12} /></button>
                         <span style={{ fontWeight: 600, minWidth: 24, textAlign: 'center' }}>{item.qty}</span>
@@ -91,7 +91,7 @@ export default function Cart() {
                     </div>
                     <div style={{ textAlign: 'right' }}>
                       <div style={{ fontWeight: 700, color: 'var(--primary)', marginBottom: '0.5rem' }}>
-                        Rs. {(item.price * item.qty).toLocaleString()}
+                        ?{(item.price * item.qty).toLocaleString()}
                       </div>
                       <button onClick={() => removeFromCart(item._id)} style={{ background: 'none', color: 'var(--error)', padding: '0.25rem' }}>
                         <Trash2 size={16} />
@@ -109,7 +109,7 @@ export default function Cart() {
                   <h3 style={{ marginBottom: '1.25rem' }}>Order Summary</h3>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.75rem', fontSize: '0.9rem' }}>
                     <span style={{ color: 'var(--gray-500)' }}>Subtotal ({cart.length} items)</span>
-                    <span>Rs. {cartTotal.toLocaleString()}</span>
+                    <span>?{cartTotal.toLocaleString()}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '0.75rem', fontSize: '0.9rem' }}>
                     <span style={{ color: 'var(--gray-500)' }}>Delivery</span>
@@ -117,7 +117,7 @@ export default function Cart() {
                   </div>
                   <div style={{ borderTop: '2px solid var(--gray-100)', paddingTop: '0.75rem', display: 'flex', justifyContent: 'space-between', fontWeight: 700, fontSize: '1.1rem', marginBottom: '1.25rem' }}>
                     <span>Total</span>
-                    <span style={{ color: 'var(--primary)' }}>Rs. {cartTotal.toLocaleString()}</span>
+                    <span style={{ color: 'var(--primary)' }}>?{cartTotal.toLocaleString()}</span>
                   </div>
                   <button
                     className="btn btn-primary btn-block btn-lg"
@@ -147,7 +147,7 @@ export default function Cart() {
             <div style={{ background: 'var(--primary-50)', borderRadius: 'var(--radius)', padding: '1rem', marginBottom: '1.5rem' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 700, fontSize: '1.1rem' }}>
                 <span>Total Amount</span>
-                <span style={{ color: 'var(--primary)' }}>Rs. {cartTotal.toLocaleString()}</span>
+                <span style={{ color: 'var(--primary)' }}>?{cartTotal.toLocaleString()}</span>
               </div>
               <p style={{ fontSize: '0.8rem', color: 'var(--gray-500)', marginTop: '0.25rem' }}>{cart.length} item(s)</p>
             </div>

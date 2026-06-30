@@ -21,7 +21,7 @@ export default function ProductCard({ product }) {
         </Link>
         <p className="product-card-seller">by {sellerName}</p>
         <div className="product-card-footer">
-          <span className="product-card-price">Rs. {price?.toLocaleString()}</span>
+          <span className="product-card-price">?{price?.toLocaleString()}</span>
           <button
             className="btn btn-primary btn-sm"
             onClick={() => addToCart({ ...product, _id: _id || product.id })}

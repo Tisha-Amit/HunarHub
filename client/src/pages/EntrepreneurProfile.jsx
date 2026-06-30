@@ -188,7 +188,7 @@ export default function EntrepreneurProfile() {
                   <div style={{ marginTop: '1rem', padding: '0.75rem', background: 'var(--primary-50)', borderRadius: 'var(--radius)' }}>
                     <div style={{ fontSize: '0.8rem', color: 'var(--gray-500)', marginBottom: '0.25rem' }}>Price Range</div>
                     <div style={{ fontWeight: 700, color: 'var(--primary)', fontSize: '1.1rem' }}>
-                      Rs. {entrepreneur.priceRange.min.toLocaleString()} – {entrepreneur.priceRange.max.toLocaleString()}
+                      ?{entrepreneur.priceRange.min.toLocaleString()} – {entrepreneur.priceRange.max.toLocaleString()}
                     </div>
                   </div>
                 )}
@@ -243,7 +243,7 @@ export default function EntrepreneurProfile() {
                   <input type="date" className="form-control" value={reqForm.scheduledDate} onChange={e => setReqForm({ ...reqForm, scheduledDate: e.target.value })} />
                 </div>
                 <div className="form-group">
-                  <label className="form-label">Budget (Rs.)</label>
+                  <label className="form-label">Budget (?)</label>
                   <input type="number" className="form-control" placeholder="e.g. 2000" value={reqForm.budget} onChange={e => setReqForm({ ...reqForm, budget: e.target.value })} />
                 </div>
               </div>

@@ -53,7 +53,7 @@ function CustomerHome() {
                 <tr key={o._id}>
                   <td style={{ fontWeight: 600, color: 'var(--gray-500)', fontSize: '0.8rem' }}>#{o._id.slice(-6).toUpperCase()}</td>
                   <td>{o.items?.length || 1} item(s)</td>
-                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>Rs. {o.totalAmount?.toLocaleString()}</td>
+                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</td>
                   <td><span className={`badge badge-${statusColor[o.status] || 'gray'}`}>{o.status}</span></td>
                   <td style={{ color: 'var(--gray-500)' }}>{new Date(o.createdAt).toLocaleDateString()}</td>
                 </tr>
@@ -96,13 +96,13 @@ function MyOrders() {
                     <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                       <img src={item.image || 'https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=80'} alt={item.title} style={{ width: 44, height: 44, borderRadius: 'var(--radius-sm)', objectFit: 'cover' }} />
                       <span style={{ fontSize: '0.9rem' }}>{item.title} × {item.quantity}</span>
-                      <span style={{ marginLeft: 'auto', color: 'var(--gray-500)' }}>Rs. {(item.price * item.quantity).toLocaleString()}</span>
+                      <span style={{ marginLeft: 'auto', color: 'var(--gray-500)' }}>?{(item.price * item.quantity).toLocaleString()}</span>
                     </div>
                   ))}
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--gray-100)', paddingTop: '0.75rem' }}>
                   <span style={{ color: 'var(--gray-500)', fontSize: '0.875rem' }}>🏠 {o.shippingAddress}</span>
-                  <span style={{ fontWeight: 800, color: 'var(--primary)' }}>Rs. {o.totalAmount?.toLocaleString()}</span>
+                  <span style={{ fontWeight: 800, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</span>
                 </div>
               </div>
             </div>
@@ -151,7 +151,7 @@ function MyServiceRequests() {
                 </div>
                 <p style={{ color: 'var(--gray-700)', marginBottom: '0.75rem' }}>{r.description}</p>
                 <div style={{ display: 'flex', gap: '1.5rem', fontSize: '0.85rem', color: 'var(--gray-500)' }}>
-                  {r.budget > 0 && <span>💰 Budget: Rs. {r.budget.toLocaleString()}</span>}
+                  {r.budget > 0 && <span>💰 Budget: ?{r.budget.toLocaleString()}</span>}
                   {r.scheduledDate && <span>📅 {new Date(r.scheduledDate).toLocaleDateString()}</span>}
                   {r.address && <span>📍 {r.address}</span>}
                 </div>

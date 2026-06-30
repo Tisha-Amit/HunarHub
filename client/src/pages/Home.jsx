@@ -56,7 +56,7 @@ export default function Home() {
           <div className="animate-fadeIn">
             <div className="hero-tag">
               <Zap size={14} />
-              Pakistan's #1 Local Artisan Platform
+              India's #1 Local Artisan Platform
             </div>
             <h1>
               Discover <span>Skilled Artisans</span><br />

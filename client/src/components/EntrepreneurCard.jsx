@@ -40,7 +40,7 @@ export default function EntrepreneurCard({ entrepreneur }) {
           </div>
 
           <div className="entrepreneur-card-location">
-            <MapPin size={12} /> {location || 'Pakistan'}
+            <MapPin size={12} /> {location || 'India'}
           </div>
 
           <div className="entrepreneur-card-skills">
@@ -54,7 +54,7 @@ export default function EntrepreneurCard({ entrepreneur }) {
             <StarRating rating={rating} count={totalReviews} />
             {priceRange?.min > 0 && (
               <span className="price-range">
-                Rs. {priceRange.min.toLocaleString()} – {priceRange.max.toLocaleString()}
+                ₹{priceRange.min.toLocaleString()} – ₹{priceRange.max.toLocaleString()}
               </span>
             )}
           </div>

@@ -180,7 +180,7 @@ const seed = async () => {
     {
       userId: entrepreneurUsers[7]._id,
       businessName: 'Kiran Leather Works',
-      bio: 'Handcrafted leather goods. Custom wallets, belts, bags, and phone cases. Quality Pakistani leather with traditional craftsmanship.',
+      bio: 'Handcrafted leather goods. Custom wallets, belts, bags, and phone cases. Quality Indian leather with traditional craftsmanship.',
       skills: ['Leather Wallets', 'Custom Belts', 'Leather Bags', 'Phone Cases', 'Engraving'],
       category: catMap['artisan'],
       location: 'Rawalpindi, Punjab',
@@ -212,7 +212,7 @@ const seed = async () => {
     {
       userId: entrepreneurUsers[9]._id,
       businessName: 'Hina Art Studio',
-      bio: 'Traditional mehndi, truck art paintings, and calligraphy. Creating beautiful Pakistani art on canvas, wood, and fabric for events and home decor.',
+      bio: 'Traditional mehndi, truck art paintings, and calligraphy. Creating beautiful Indian art on canvas, wood, and fabric for events and home decor.',
       skills: ['Truck Art', 'Calligraphy', 'Mehndi Design', 'Canvas Painting', 'Wood Art'],
       category: catMap['artisan'],
       location: 'Lahore, Punjab',
@@ -245,9 +245,9 @@ const seed = async () => {
     { entrepreneurId: eMap[4]._id, title: 'Fresh Vegetable Basket (5kg)', description: 'Freshly sourced seasonal vegetables delivered to your door. Mixed basket with 8-10 varieties.', price: 500, images: ['https://images.unsplash.com/photo-1542838132-92c53300491e?w=500'], category: catMap['small-vendor'], stock: 200, tags: ['vegetables', 'fresh', 'organic'] },
     { entrepreneurId: eMap[5]._id, title: 'Bridal Lehenga Custom Stitching', description: 'Full custom bridal lehenga stitching with embellishments. 2-3 week delivery. Consultations available.', price: 15000, images: ['https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=500'], category: catMap['tailor'], stock: 5, tags: ['bridal', 'lehenga', 'wedding'] },
     { entrepreneurId: eMap[6]._id, title: 'Blue Pottery Decorative Vase', description: 'Authentic Lahori blue pottery vase, hand-painted with floral patterns. 10 inch height.', price: 2500, images: ['https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=500'], category: catMap['potter'], stock: 15, tags: ['blue pottery', 'vase', 'lahori'] },
-    { entrepreneurId: eMap[7]._id, title: 'Handcrafted Leather Wallet', description: 'Genuine Pakistani leather bifold wallet. RFID protected, 8 card slots, slim design.', price: 1500, images: ['https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500'], category: catMap['artisan'], stock: 40, tags: ['wallet', 'leather', 'handmade'] },
+    { entrepreneurId: eMap[7]._id, title: 'Handcrafted Leather Wallet', description: 'Genuine Indian leather bifold wallet. RFID protected, 8 card slots, slim design.', price: 1500, images: ['https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500'], category: catMap['artisan'], stock: 40, tags: ['wallet', 'leather', 'handmade'] },
     { entrepreneurId: eMap[8]._id, title: 'Traditional Clay Cooking Pot', description: 'Classic clay handi for slow cooking daal and curries. Gives authentic earthy flavor. 2L size.', price: 450, images: ['https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=500'], category: catMap['potter'], stock: 60, tags: ['handi', 'cooking', 'clay'] },
-    { entrepreneurId: eMap[9]._id, title: 'Pakistani Truck Art Canvas Painting', description: 'Vibrant hand-painted truck art on stretched canvas. 18x24 inch. Custom themes on request.', price: 4500, images: ['https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=500'], category: catMap['artisan'], stock: 10, tags: ['truck art', 'painting', 'canvas'] },
+    { entrepreneurId: eMap[9]._id, title: 'Indian Truck Art Canvas Painting', description: 'Vibrant hand-painted truck art on stretched canvas. 18x24 inch. Custom themes on request.', price: 4500, images: ['https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=500'], category: catMap['artisan'], stock: 10, tags: ['truck art', 'painting', 'canvas'] },
     { entrepreneurId: eMap[9]._id, title: 'Arabic/Urdu Calligraphy Frame', description: 'Custom calligraphy in Arabic or Urdu. Your chosen text, beautifully framed. 12x16 inch.', price: 2800, images: ['https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=500'], category: catMap['artisan'], stock: 20, tags: ['calligraphy', 'urdu', 'arabic', 'custom'] },
   ]);
   console.log('✅ Products created');

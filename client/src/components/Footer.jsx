@@ -50,14 +50,14 @@ export default function Footer() {
 
           <div>
             <h4>Contact</h4>
-            <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><MapPin size={14} /> Lahore, Pakistan</a>
+            <a href="#" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><MapPin size={14} /> Mumbai, India</a>
             <a href="mailto:hello@hunarhub.com" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><Mail size={14} /> hello@hunarhub.com</a>
-            <a href="tel:+923001234567" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><Phone size={14} /> +92-300-1234567</a>
+            <a href="tel:+919876543210" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><Phone size={14} /> +91-98765-43210</a>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} HunarHub. Made with ❤️ for local artisans of Pakistan.</p>
+          <p>© {new Date().getFullYear()} HunarHub. Made with ❤️ for local artisans of India.</p>
         </div>
       </div>
     </footer>
