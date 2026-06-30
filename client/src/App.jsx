@@ -17,6 +17,7 @@ import Register from './pages/auth/Register';
 import CustomerDashboard from './pages/customer/CustomerDashboard';
 import EntrepreneurDashboard from './pages/entrepreneur/EntrepreneurDashboard';
 import AdminDashboard from './pages/admin/AdminDashboard';
+import ProductDetail from './pages/ProductDetail';
 
 function AppLayout({ children }) {
   return (
@@ -58,6 +59,7 @@ export default function App() {
             <Route path="/marketplace" element={<AppLayout><Marketplace /></AppLayout>} />
             <Route path="/entrepreneurs/:id" element={<AppLayout><EntrepreneurProfile /></AppLayout>} />
             <Route path="/cart" element={<AppLayout><Cart /></AppLayout>} />
+            <Route path="/products/:id" element={<AppLayout><ProductDetail /></AppLayout>} />
 
             {/* Auth – no footer */}
             <Route path="/login" element={<Login />} />
