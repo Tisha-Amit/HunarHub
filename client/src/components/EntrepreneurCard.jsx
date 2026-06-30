@@ -54,7 +54,7 @@ export default function EntrepreneurCard({ entrepreneur }) {
             <StarRating rating={rating} count={totalReviews} />
             {priceRange?.min > 0 && (
               <span className="price-range">
-                ₹{priceRange.min.toLocaleString()} – ₹{priceRange.max.toLocaleString()}
+                {"\u20B9"}{priceRange.min.toLocaleString()} – {"\u20B9"}{priceRange.max.toLocaleString()}
               </span>
             )}
           </div>

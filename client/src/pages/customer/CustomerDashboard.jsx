@@ -53,7 +53,7 @@ function CustomerHome() {
                 <tr key={o._id}>
                   <td style={{ fontWeight: 600, color: 'var(--gray-500)', fontSize: '0.8rem' }}>#{o._id.slice(-6).toUpperCase()}</td>
                   <td>{o.items?.length || 1} item(s)</td>
-                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</td>
+                  <td style={{ fontWeight: 700, color: 'var(--primary)' }}>{"\u20B9"}{o.totalAmount?.toLocaleString()}</td>
                   <td><span className={`badge badge-${statusColor[o.status] || 'gray'}`}>{o.status}</span></td>
                   <td style={{ color: 'var(--gray-500)' }}>{new Date(o.createdAt).toLocaleDateString()}</td>
                 </tr>
@@ -102,7 +102,7 @@ function MyOrders() {
                 </div>
                 <div style={{ display: 'flex', justifyContent: 'space-between', borderTop: '1px solid var(--gray-100)', paddingTop: '0.75rem' }}>
                   <span style={{ color: 'var(--gray-500)', fontSize: '0.875rem' }}>🏠 {o.shippingAddress}</span>
-                  <span style={{ fontWeight: 800, color: 'var(--primary)' }}>?{o.totalAmount?.toLocaleString()}</span>
+                  <span style={{ fontWeight: 800, color: 'var(--primary)' }}>{"\u20B9"}{o.totalAmount?.toLocaleString()}</span>
                 </div>
               </div>
             </div>
@@ -151,7 +151,7 @@ function MyServiceRequests() {
                 </div>
                 <p style={{ color: 'var(--gray-700)', marginBottom: '0.75rem' }}>{r.description}</p>
                 <div style={{ display: 'flex', gap: '1.5rem', fontSize: '0.85rem', color: 'var(--gray-500)' }}>
-                  {r.budget > 0 && <span>💰 Budget: ?{r.budget.toLocaleString()}</span>}
+                  {r.budget > 0 && <span>💰 Budget: {"\u20B9"}{r.budget.toLocaleString()}</span>}
                   {r.scheduledDate && <span>📅 {new Date(r.scheduledDate).toLocaleDateString()}</span>}
                   {r.address && <span>📍 {r.address}</span>}
                 </div>

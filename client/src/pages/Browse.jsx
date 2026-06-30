@@ -115,11 +115,11 @@ export default function Browse() {
             />
           </div>
           <div style={{ flex: '1 1 130px' }}>
-            <label className="form-label">Min Price (?)</label>
+            <label className="form-label">Min Price (&#8377;)</label>
             <input className="form-control" style={{ borderRadius: 'var(--radius-full)' }} type="number" placeholder="0" value={minPrice} onChange={e => setMinPrice(e.target.value)} />
           </div>
           <div style={{ flex: '1 1 130px' }}>
-            <label className="form-label">Max Price (?)</label>
+            <label className="form-label">Max Price (&#8377;)</label>
             <input className="form-control" style={{ borderRadius: 'var(--radius-full)' }} type="number" placeholder="50000" value={maxPrice} onChange={e => setMaxPrice(e.target.value)} />
           </div>
           <button className="btn btn-primary" onClick={() => fetchEntrepreneurs()}>Apply</button>
